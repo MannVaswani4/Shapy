@@ -73,7 +73,7 @@ export default function Home() {
     }
   };
 
-  const showBackButton = ['login', 'welcome', 'class-select', 'student-setup', 'player-select'].includes(phase);
+  const showBackButton = ['login', 'welcome', 'class-select', 'class-create', 'student-setup', 'player-select'].includes(phase);
 
   const renderCurrentPhase = () => {
     switch (phase) {
